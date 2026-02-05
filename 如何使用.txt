@@ -1,0 +1,2 @@
+把压缩包内的ComfyUI_GRSai_Chat文件夹放到comfyui/custom_nodes文件夹中
+具体节点介绍说明看PPT
